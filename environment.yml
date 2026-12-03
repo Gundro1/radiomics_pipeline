@@ -1,0 +1,12 @@
+# Conda environment used for the reported results (Windows 11, Miniforge).
+# PyRadiomics 3.1.0 is installed from its official pre-built file, which exists for Python 3.9 or older on Windows.
+#   conda env create -f environment.yml
+#   conda activate hecktor-radiomics
+name: hecktor-radiomics
+channels:
+  - conda-forge
+dependencies:
+  - python=3.9
+  - pip
+  - pip:
+      - -r requirements.txt

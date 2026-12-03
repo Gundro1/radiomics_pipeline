@@ -1,0 +1,2 @@
+Total_Patients,Median_Risk_Cutpoint,High_Risk_N,Low_Risk_N,Log_Rank_Chi2,Log_Rank_p_value,HR_Model,Hazard_Ratio,HR_95CI_Lower,HR_95CI_Upper
+651,0.3138,326,325,21.5401,3.4650677678660274e-06,Cox_Proportional_Hazards_lifelines,2.31,1.61,3.33

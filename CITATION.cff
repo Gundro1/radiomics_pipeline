@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite it as below."
+title: "Radiomics pipeline for predicting recurrence-free survival in head and neck cancer from FDG-PET/CT (HECKTOR 2025)"
+type: software
+authors:
+  - family-names: Ogundero
+    given-names: Azeez Abiodun
+    affiliation: "College of Medicine, University of Lagos"
+repository-code: "https://github.com/Gundro1/radiomics_pipeline"
+license: MIT
+date-released: "2026-11-26"
+keywords:
+  - radiomics
+  - FDG-PET/CT
+  - head and neck cancer
+  - recurrence-free survival
+  - survival analysis
+  - machine learning
+  - HECKTOR

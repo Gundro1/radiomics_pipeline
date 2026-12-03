@@ -1,0 +1,13 @@
+# Patient data and anything produced from it stay on your own computer
+data/
+outputs/
+*.nii
+*.nii.gz
+*.xlsx
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+.ipynb_checkpoints/
